@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro Cita Fisioterapia</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <h1>Registro de Cita Fisioterapéutica</h1>
+</header>
+
+<main>
+    <form>
+
+        <section>
+            <h2>Datos del Paciente</h2>
+            <label>Nombre:</label>
+            <input type="text" required>
+
+            <label>Cédula:</label>
+           <input type="text" required>
+
+            <label>Edad:</label>
+            <input type="number">
+
+            <label>Teléfono:</label>
+            <input type="tel">
+
+            <label>Correo:</label>
+            <input type="email">
+        </section>
+
+        <section>
+            <h2>Estado de Salud</h2>
+            <label>Condición actual:</label>
+            <textarea></textarea>
+
+            <label>Enfermedades previas:</label>
+            <textarea></textarea>
+
+            <label>Nivel de dolor (1-10):</label>
+            <input type="text" min="1" max="10">
+        </section>
+
+        <section>
+            <h2>Citas Previas</h2>
+            <label>¿Ha asistido antes?</label>
+            <select>
+                <option> SI </option>
+                <option> NO </option>
+            </select>
+
+            <label>Fecha última cita:</label>
+            <input type="date">
+
+            <label>Observaciones:</label>
+            <textarea></textarea>
+        </section>
+
+        <section>
+            <h2>Actividad Realizada</h2>
+            <label>Tipo de terapia:</label>
+            <input type="text" required>
+
+            <label>Duración (minutos):</label>
+            <input type="number">
+
+            <label>Ejercicios realizados:</label>
+            <textarea></textarea>
+        </section>
+
+        <section>
+            <h2>Fórmula Médica</h2>
+            <label>Medicamentos:</label>
+            <textarea></textarea>
+
+            <label>Recomendaciones:</label>
+            <textarea></textarea>
+        </section>
+
+        <div class="botones">
+            <button type="submit">Guardar</button>
+            <button type="reset">Cancelar</button>
+        </div>
+
+    </form>
+</main>
+
+<footer>
+    <p>Sistema Fisioterapéutico © 2026</p>
+</footer>
+
+</body>
+</html>
